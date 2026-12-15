@@ -1,0 +1,5 @@
+[
+  { "id": 1, "titulo": "Informe-se", "texto": "Conheça os cuidados e as etapas da doação de sangue.", "destino": "ComoDoar", "rotulo": "Ver como doar" },
+  { "id": 2, "titulo": "Encontre um local", "texto": "Consulte os hemocentros de referência.", "destino": "Locais", "rotulo": "Ver hemocentros" },
+  { "id": 3, "titulo": "Faça parte", "texto": "Cadastre-se para fazer parte da comunidade.", "destino": "Cadastro", "rotulo": "Quero me cadastrar" }
+]

@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Vida em Gotas",
+    "slug": "snack-d36aeb50-8191-4284-861a-4fd5f85ccdc5",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": { "supportsTablet": true },
+    "android": {
+      "package": "br.edu.cps.vidaemgotas",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#D62839"
+      }
+    },
+    "web": { "favicon": "./assets/favicon.png" }
+  }
+}

@@ -1,0 +1,18 @@
+[
+  { "id": 1, "nome": "Fundação Pró-Sangue", "cidade": "São Paulo", "estado": "SP", "resumo": "Hemocentro de referência na capital paulista." },
+  { "id": 2, "nome": "Hemocentro da Unicamp", "cidade": "Campinas", "estado": "SP", "resumo": "Serviço de hemoterapia da região de Campinas." },
+  { "id": 3, "nome": "Hemocentro de Ribeirão Preto", "cidade": "Ribeirão Preto", "estado": "SP", "resumo": "Serviço de hemoterapia da região de Ribeirão Preto." },
+  { "id": 4, "nome": "Hemorio", "cidade": "Rio de Janeiro", "estado": "RJ", "resumo": "Hemocentro de referência no estado do Rio de Janeiro." },
+  { "id": 5, "nome": "Hemominas", "cidade": "Belo Horizonte", "estado": "MG", "resumo": "Rede de hemocentros de Minas Gerais." },
+  { "id": 6, "nome": "Hemoes", "cidade": "Vitória", "estado": "ES", "resumo": "Hemocentro de referência no Espírito Santo." },
+  { "id": 7, "nome": "Hemepar", "cidade": "Curitiba", "estado": "PR", "resumo": "Hemocentro de referência no Paraná." },
+  { "id": 8, "nome": "Hemosc", "cidade": "Florianópolis", "estado": "SC", "resumo": "Hemocentro de referência em Santa Catarina." },
+  { "id": 9, "nome": "Hemocentro do Rio Grande do Sul", "cidade": "Porto Alegre", "estado": "RS", "resumo": "Hemocentro de referência no Rio Grande do Sul." },
+  { "id": 10, "nome": "Hemoba", "cidade": "Salvador", "estado": "BA", "resumo": "Hemocentro de referência na Bahia." },
+  { "id": 11, "nome": "Hemope", "cidade": "Recife", "estado": "PE", "resumo": "Hemocentro de referência em Pernambuco." },
+  { "id": 12, "nome": "Hemoce", "cidade": "Fortaleza", "estado": "CE", "resumo": "Hemocentro de referência no Ceará." },
+  { "id": 13, "nome": "Hemocentro de Brasília", "cidade": "Brasília", "estado": "DF", "resumo": "Hemocentro de referência no Distrito Federal." },
+  { "id": 14, "nome": "Hemogo", "cidade": "Goiânia", "estado": "GO", "resumo": "Hemocentro de referência em Goiás." },
+  { "id": 15, "nome": "Hemoam", "cidade": "Manaus", "estado": "AM", "resumo": "Hemocentro de referência no Amazonas." },
+  { "id": 16, "nome": "Hemopa", "cidade": "Belém", "estado": "PA", "resumo": "Hemocentro de referência no Pará." }
+]

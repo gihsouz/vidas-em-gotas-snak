@@ -1,0 +1,12 @@
+[
+  { "id": 1, "grupo": "antes", "titulo": "Alimente-se adequadamente", "texto": "Procure estar bem alimentado antes da doação, seguindo as orientações do serviço de coleta." },
+  { "id": 2, "grupo": "antes", "titulo": "Mantenha-se hidratado", "texto": "A hidratação é importante. Beba água regularmente antes de comparecer ao hemocentro." },
+  { "id": 3, "grupo": "antes", "titulo": "Leve seus documentos", "texto": "Tenha em mãos um documento oficial com foto e consulte previamente as orientações da instituição escolhida." },
+  { "id": 4, "grupo": "durante", "titulo": "Recepção e cadastro", "texto": "O candidato é recebido na instituição e realiza seu cadastro, apresentando a documentação necessária." },
+  { "id": 5, "grupo": "durante", "titulo": "Triagem e avaliação", "texto": "São realizadas entrevistas e avaliações para verificar se o candidato atende aos critérios para a doação." },
+  { "id": 6, "grupo": "durante", "titulo": "Coleta de sangue", "texto": "Quando considerado apto, o doador segue para a coleta, realizada por profissionais capacitados." },
+  { "id": 7, "grupo": "durante", "titulo": "Orientações finais", "texto": "Após a coleta, o doador recebe orientações sobre os cuidados necessários antes de deixar a instituição." },
+  { "id": 8, "grupo": "depois", "titulo": "Faça um lanche", "texto": "Siga as orientações da instituição e aproveite o período de repouso recomendado após a coleta." },
+  { "id": 9, "grupo": "depois", "titulo": "Continue se hidratando", "texto": "Mantenha uma boa hidratação e observe as recomendações fornecidas pelos profissionais de saúde." },
+  { "id": 10, "grupo": "depois", "titulo": "Respeite as orientações", "texto": "Siga os cuidados indicados pelo hemocentro e procure atendimento caso apresente algum sintoma preocupante." }
+]
